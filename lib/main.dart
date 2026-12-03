@@ -138,7 +138,7 @@ class _RegisterPageState extends State<RegisterPage> {
           const SocialAuthOptions(action: 'Daftar'),
           TextButton(
             onPressed: () => Navigator.pop(context),
-            child: const Text('Sudah punya akun? Masuk'),
+            child: const Text('Sudah punya akun belumm? Masuk dulu lahhc'),
           ),
         ],
       ),
